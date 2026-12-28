@@ -1,0 +1,18 @@
+# Terraform's working files. The state can hold account ids and email addresses: never in Git.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# Settings and keys
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+
+.DS_Store
