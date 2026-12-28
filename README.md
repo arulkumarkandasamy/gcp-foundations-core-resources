@@ -58,3 +58,7 @@ gcloud auth revoke
 ## Keep your own data out of Git
 
 Terraform writes what it created to `terraform.tfstate`. That file can hold account ids and your email address. The `.gitignore` here leaves out state files, plan files and `.tfvars` files; keep it that way in your fork. Do not delete a state file while its resources exist, because `terraform destroy` needs it.
+
+## Licence
+
+[MIT](LICENSE): you may use, change and share this code.
